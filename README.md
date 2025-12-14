@@ -1,36 +1,163 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Breast Cancer Detection Website
+
+A modern, professional, and responsive website for an AI Breast Cancer Detection product built with Next.js, TypeScript, Tailwind CSS, Three.js, and Framer Motion.
+
+## Features
+
+- 🎨 **Modern Design**: Beautiful pink and white theme
+- 🎭 **Animations**: Smooth animations and transitions using Framer Motion
+- 🎯 **3D Visualizations**: Interactive Three.js 3D elements
+- 📊 **Interactive Charts**: Statistics visualization using Chart.js
+- 📱 **Fully Responsive**: Optimized for mobile, tablet, and desktop
+- ⚡ **Performance**: Fast-loading and optimized for SEO
+- 🎪 **Interactive Sections**:
+  - Hero section with 3D visualization
+  - Features showcase
+  - Step-by-step "How It Works" guide
+  - Demo section
+  - Statistics with interactive charts
+  - Testimonials from healthcare professionals
+  - Professional footer
+
+## Tech Stack
+
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4
+- **3D Graphics**: Three.js with @react-three/fiber and @react-three/drei
+- **Animations**: Framer Motion
+- **Charts**: Chart.js with react-chartjs-2
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ and npm
+
+### Installation
+
+1. Install dependencies:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Run the development server:
+```bash
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build for Production
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deploy to Vercel
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Option 1: Deploy via Vercel CLI
 
-## Deploy on Vercel
+1. Install Vercel CLI globally:
+```bash
+npm i -g vercel
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. Run the deployment command:
+```bash
+vercel
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3. Follow the prompts to deploy your project.
+
+### Option 2: Deploy via Vercel Dashboard
+
+1. Push your code to GitHub, GitLab, or Bitbucket
+2. Import your repository on [Vercel](https://vercel.com/new)
+3. Vercel will automatically detect it's a Next.js project and configure the build settings
+4. Click "Deploy" and your site will be live!
+
+### Option 3: Deploy via GitHub Integration
+
+1. Push your code to a GitHub repository
+2. Go to [Vercel Dashboard](https://vercel.com/dashboard)
+3. Click "Add New Project"
+4. Import your GitHub repository
+5. Vercel will auto-detect Next.js and deploy automatically
+
+The deployment will be live at a URL like: `https://your-project-name.vercel.app`
+
+## Project Structure
+
+```
+├── app/
+│   ├── components/          # Reusable React components
+│   │   ├── Navbar.tsx       # Navigation bar with theme toggle
+│   │   ├── Hero.tsx         # Landing hero section
+│   │   ├── Features.tsx     # Features showcase
+│   │   ├── HowItWorks.tsx   # Step-by-step process
+│   │   ├── Demo.tsx         # Interactive demo section
+│   │   ├── Statistics.tsx   # Charts and statistics
+│   │   ├── Testimonials.tsx # User testimonials
+│   │   ├── Footer.tsx       # Footer with links
+│   │   ├── AIVisualization.tsx # Three.js 3D component
+│   │   ├── Button.tsx       # Reusable button component
+│   │   └── Card.tsx         # Reusable card component
+│   ├── layout.tsx           # Root layout
+│   ├── page.tsx             # Main page
+│   └── globals.css          # Global styles
+└── public/                  # Static assets
+```
+
+## Key Components
+
+### Three.js Visualization
+Interactive 3D sphere visualization that adapts to the current theme, demonstrating the AI technology.
+
+### Statistics Section
+Interactive charts showing:
+- Detection accuracy by cancer stage
+- Cases detected over time
+- Results distribution (true/false positives/negatives)
+
+### Responsive Design
+All components are fully responsive and optimized for:
+- Mobile devices (320px+)
+- Tablets (768px+)
+- Desktops (1024px+)
+
+## Customization
+
+### Colors
+The theme colors can be customized in `app/globals.css`:
+- Light mode: Pink and white palette
+- Dark mode: Pink and black palette with complementary shades
+
+### Content
+All content (features, statistics, testimonials) can be easily updated in their respective component files.
+
+## SEO Optimization
+
+- Semantic HTML structure
+- Meta tags in layout.tsx
+- Open Graph tags for social sharing
+- Descriptive alt texts
+- Proper heading hierarchy
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## License
+
+This project is private and proprietary.
+
+## Support
+
+For questions or support, please contact the development team.
